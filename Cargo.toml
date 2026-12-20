@@ -44,7 +44,7 @@ proof-api = []
 
 [dependencies]
 vstd = "=0.0.0-2026-05-24-0157"
-indexmap = "=2.14.2"
+indexmap = "=2.15.0"
 
 [dev-dependencies]
 criterion = { version = "=0.8.2", default-features = false, features = ["cargo_bench_support"] }
